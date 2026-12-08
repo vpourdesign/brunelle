@@ -842,5 +842,493 @@
       "firm": "Alain Brunelle, Courtier Immobilier Inc."
     },
     "slug": "20332015-557-rue-magnan-sainte-therese"
+  },
+  {
+    "mls": "25267175",
+    "price": 1595000,
+    "typeCode": "",
+    "typeLabel": "Maison unifamiliale",
+    "street": "57 Rue Quidoz",
+    "city": "Sainte-Thérèse",
+    "postalCode": "J7E4L3",
+    "yearBuilt": "1973",
+    "areaTerrain": "2248.10 MC",
+    "lat": 45.65230213,
+    "lon": -73.83061052,
+    "descFr": "Une propriété d'exception située dans l'un des quartiers les plus recherchés de Sainte-Thérèse! Implantée sur un magnifique terrain de 24 000 pieds carrés, cette propriété offre une occasion immobilière unique : la possibilité de subdiviser le terrain afin de conserver 11 000 pieds carrés pour la résidence et de revendre une parcelle de 13 000 pieds carrés, dont la valeur est estimée à environ 700 000 $. Une perspective financière particulièrement avantageuse pour l'acquisition de cette remarquable demeure. Découvrez une résidence au charme intemporel, offrant d'impressionnantes pièces de vie au rez-de-chaussée, volumineuses, chaleureuses et invitantes, cinq chambres à coucher, deux salles de bain, une magnifique verrière, deux foyers et un sous-sol entièrement aménagé. Une propriété alliant élégance, caractère et potentiel immobilier exceptionnel. Un véritable coup de coeur et une occasion à saisir!",
+    "remFr": "Propriété d'exception située dans l'un des quartiers les plus recherchés de Sainte-Thérèse! Implantée sur un magnifique terrain de 24 000 pieds carrés, elle offre la possibilité de subdivision, conservant 11 000 pieds carrés pour la résidence et permettant la revente d'un terrain de 13 000 pieds carrés, d'une valeur estimée à 700 000 $. Une occasion financière exceptionnelle! Découvrez une demeure au charme intemporel, offrant de volumineuses pièces de vie chaleureuses au rez-de-chaussée, cinq chambres, deux salles de bain, une magnifique verrière, deux foyers et un sous-sol aménagé. Un véritable coup de coeur!",
+    "photos": [
+      {
+        "seq": 1,
+        "type": "AERIENNE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE92575D1B1B950D1E&t=pi&f=I"
+      },
+      {
+        "seq": 2,
+        "type": "VDE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9A5A1D1B1B950D4A&t=pi&f=I"
+      },
+      {
+        "seq": 3,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83346D1B1B950D2A&t=pi&f=I"
+      },
+      {
+        "seq": 4,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8332DD1B1B950DCA&t=pi&f=I"
+      },
+      {
+        "seq": 5,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83348D1B1B950DE2&t=pi&f=I"
+      },
+      {
+        "seq": 6,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8334FD1B1B950DAA&t=pi&f=I"
+      },
+      {
+        "seq": 7,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83349D1B1B950D0A&t=pi&f=I"
+      },
+      {
+        "seq": 8,
+        "type": "VDE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83313D1B1B950DBB&t=pi&f=I"
+      },
+      {
+        "seq": 9,
+        "type": "SAM",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83342D1B1B950DF2&t=pi&f=I"
+      },
+      {
+        "seq": 10,
+        "type": "SAM",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83340D1B1B950D8E&t=pi&f=I"
+      },
+      {
+        "seq": 11,
+        "type": "SAM",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8334CD1B1B950D92&t=pi&f=I"
+      },
+      {
+        "seq": 12,
+        "type": "VDE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8334BD1B1B950D7B&t=pi&f=I"
+      },
+      {
+        "seq": 13,
+        "type": "VDE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83318D1B1B950D30&t=pi&f=I"
+      },
+      {
+        "seq": 14,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833D6D1B1B950D54&t=pi&f=I"
+      },
+      {
+        "seq": 15,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8331ED1B1B950D60&t=pi&f=I"
+      },
+      {
+        "seq": 16,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83765D1B1B9501D4&t=pi&f=I"
+      },
+      {
+        "seq": 17,
+        "type": "CORRIDOR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8376CD1B1B95011A&t=pi&f=I"
+      },
+      {
+        "seq": 18,
+        "type": "SOL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83738D1B1B95014B&t=pi&f=I"
+      },
+      {
+        "seq": 19,
+        "type": "SOL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8375BD1B1B950121&t=pi&f=I"
+      },
+      {
+        "seq": 20,
+        "type": "SOL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83751D1B1B9501CE&t=pi&f=I"
+      },
+      {
+        "seq": 21,
+        "type": "SOL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8377FD1B1B9501E4&t=pi&f=I"
+      },
+      {
+        "seq": 22,
+        "type": "BUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83320D1B1B9501AA&t=pi&f=I"
+      },
+      {
+        "seq": 23,
+        "type": "HAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83798D1B1B950101&t=pi&f=I"
+      },
+      {
+        "seq": 24,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83343D1B1B9501BD&t=pi&f=I"
+      },
+      {
+        "seq": 25,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83322D1B1B9501FE&t=pi&f=I"
+      },
+      {
+        "seq": 26,
+        "type": "ESCA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83325D1B1B950181&t=pi&f=I"
+      },
+      {
+        "seq": 27,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833CDD1B1B950194&t=pi&f=I"
+      },
+      {
+        "seq": 28,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833C2D1B1B95017A&t=pi&f=I"
+      },
+      {
+        "seq": 29,
+        "type": "CCP",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833C8D1B1B950131&t=pi&f=I"
+      },
+      {
+        "seq": 30,
+        "type": "CCP",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833C7D1B1B95015C&t=pi&f=I"
+      },
+      {
+        "seq": 31,
+        "type": "SDB",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833E1D1B1B95016B&t=pi&f=I"
+      },
+      {
+        "seq": 32,
+        "type": "SDB",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833ECD1B1B9504DD&t=pi&f=I"
+      },
+      {
+        "seq": 33,
+        "type": "SDB",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833E9D1B1B95041E&t=pi&f=I"
+      },
+      {
+        "seq": 34,
+        "type": "ESCA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833E6D1B1B95044D&t=pi&f=I"
+      },
+      {
+        "seq": 35,
+        "type": "SFM",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833A0D1B1B950420&t=pi&f=I"
+      },
+      {
+        "seq": 36,
+        "type": "SFM",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833A7D1B1B9504CD&t=pi&f=I"
+      },
+      {
+        "seq": 37,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8330CD1B1B9504E0&t=pi&f=I"
+      },
+      {
+        "seq": 38,
+        "type": "BUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833B0D1B1B9504A4&t=pi&f=I"
+      },
+      {
+        "seq": 39,
+        "type": "SDB",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833B5D1B1B950400&t=pi&f=I"
+      },
+      {
+        "seq": 40,
+        "type": "SDL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833F2D1B1B9504B1&t=pi&f=I"
+      },
+      {
+        "seq": 41,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE833FBD1B1B9504F0&t=pi&f=I"
+      },
+      {
+        "seq": 42,
+        "type": "FACARR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83359D1B1B950480&t=pi&f=I"
+      },
+      {
+        "seq": 43,
+        "type": "FACARR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83377D1B1B950490&t=pi&f=I"
+      },
+      {
+        "seq": 44,
+        "type": "TERA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8337FD1B1B95047B&t=pi&f=I"
+      },
+      {
+        "seq": 45,
+        "type": "TERA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83364D1B1B95043E&t=pi&f=I"
+      },
+      {
+        "seq": 46,
+        "type": "FACA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83384D1B1B950451&t=pi&f=I"
+      },
+      {
+        "seq": 47,
+        "type": "FACA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE835C2D1B1B950461&t=pi&f=I"
+      },
+      {
+        "seq": 48,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8333FD1B1B9502D1&t=pi&f=I"
+      },
+      {
+        "seq": 49,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83333D1B1B950212&t=pi&f=I"
+      },
+      {
+        "seq": 50,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83350D1B1B950244&t=pi&f=I"
+      },
+      {
+        "seq": 51,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE8336BD1B1B95022E&t=pi&f=I"
+      },
+      {
+        "seq": 52,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE83363D1B1B9502CB&t=pi&f=I"
+      },
+      {
+        "seq": 53,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9257BD1B1B9502EF&t=pi&f=I"
+      },
+      {
+        "seq": 54,
+        "type": "AERIENNE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9257FD1B1B9502A1&t=pi&f=I"
+      },
+      {
+        "seq": 55,
+        "type": "VUE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9A89BD1B1B95020F&t=pi&f=I"
+      }
+    ],
+    "features": [
+      {
+        "code": "ALLE",
+        "value": "ASPH"
+      },
+      {
+        "code": "EAU",
+        "value": "AMU"
+      },
+      {
+        "code": "ENER",
+        "value": "ELEC"
+      },
+      {
+        "code": "FOND",
+        "value": "BETO"
+      },
+      {
+        "code": "FOPO",
+        "value": "BOIS"
+      },
+      {
+        "code": "SS",
+        "value": "6"
+      },
+      {
+        "code": "SS",
+        "value": "AMNT"
+      },
+      {
+        "code": "STAT",
+        "value": "EXT"
+      },
+      {
+        "code": "SYEG",
+        "value": "EGMU"
+      },
+      {
+        "code": "TOIT",
+        "value": "BAA"
+      },
+      {
+        "code": "ZONG",
+        "value": "RES"
+      }
+    ],
+    "rooms": [
+      {
+        "seq": 1,
+        "code": "HAL",
+        "level": "RC",
+        "dim": "11x8 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 2,
+        "code": "S-E",
+        "level": "RC",
+        "dim": "16.5x6 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 3,
+        "code": "CAC",
+        "level": "RC",
+        "dim": "11.6x11 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 4,
+        "code": "CUI",
+        "level": "RC",
+        "dim": "16.2x28.3 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 5,
+        "code": "SAM",
+        "level": "RC",
+        "dim": "28.3x11.5 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 6,
+        "code": "SAL",
+        "level": "RC",
+        "dim": "15.4x20.7 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 7,
+        "code": "SAL",
+        "level": "RC",
+        "dim": "14.4x17.6 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 8,
+        "code": "SOL",
+        "level": "RC",
+        "dim": "16.3x21.4 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 9,
+        "code": "CCP",
+        "level": "2",
+        "dim": "13.5x17.3 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 10,
+        "code": "CAC",
+        "level": "2",
+        "dim": "11x13.8 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 11,
+        "code": "CAC",
+        "level": "2",
+        "dim": "10.3x11.1 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 12,
+        "code": "SDB",
+        "level": "2",
+        "dim": "11.9x12.2 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 13,
+        "code": "SFM",
+        "level": "0",
+        "dim": "31.3x17.8 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 14,
+        "code": "SDB",
+        "level": "0",
+        "dim": "6.2x10.1 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 15,
+        "code": "BUR",
+        "level": "0",
+        "dim": "10.7x13.5 P",
+        "rev": "BOIS"
+      },
+      {
+        "seq": 16,
+        "code": "CAC",
+        "level": "0",
+        "dim": "15.8x20.3 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 17,
+        "code": "CAC",
+        "level": "0",
+        "dim": "16x10.7 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 18,
+        "code": "SDB",
+        "level": "0",
+        "dim": "9x8 P",
+        "rev": "BETO"
+      },
+      {
+        "seq": 19,
+        "code": "SDL",
+        "level": "0",
+        "dim": "15x12 P",
+        "rev": "CERAM"
+      }
+    ],
+    "links": [],
+    "isCoBroker": false,
+    "primaryBrokerNo": "65704",
+    "primaryBroker": {
+      "no": "65704",
+      "firstName": "Alain",
+      "lastName": "Brunelle",
+      "fullName": "Alain Brunelle",
+      "phone": "5149724207",
+      "email": "alainbrunelle@alainbrunelle.com",
+      "website": "http://www.alainbrunelle.com",
+      "photo": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDDD14139DDD1DD8BDDE&t=c&f=I",
+      "firm": "Alain Brunelle, Courtier Immobilier Inc."
+    },
+    "slug": "25267175-57-rue-quidoz-sainte-therese"
   }
 ]

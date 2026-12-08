@@ -1,19 +1,20 @@
 {
-  "total": 2,
-  "avgPrice": 731950,
-  "totalValue": 1463900,
+  "total": 3,
+  "avgPrice": 1019633,
+  "totalValue": 3058900,
   "byCity": {
-    "Sainte-Thérèse": 2
+    "Sainte-Thérèse": 3
   },
   "byType": {
     "Propriété": 1,
-    "Maison de ville": 1
+    "Maison de ville": 1,
+    "Maison unifamiliale": 1
   },
   "priceRanges": {
     "<300k": 0,
     "300-500k": 0,
     "500-800k": 1,
     "800k-1.5M": 1,
-    ">1.5M": 0
+    ">1.5M": 1
   }
 }
