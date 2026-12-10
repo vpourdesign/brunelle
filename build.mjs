@@ -6578,6 +6578,16 @@ console.log(`Generated ${allUrls.length} pages → ${SITE}`);
     n++;
   }
 
+  // Nettoyer les fiches EN orphelines (propriété retirée du flux FR) : sinon elles restent en ligne avec un vieux menu
+  const enPropsDir=path.join(SITE,'en','nos-proprietes');
+  if(fs.existsSync(enPropsDir)){
+    for(const d of fs.readdirSync(enPropsDir)){
+      const full=path.join(enPropsDir,d);
+      if(!fs.statSync(full).isDirectory()) continue;
+      if(!fs.existsSync(path.join(SITE,'nos-proprietes',d))) fs.rmSync(full,{recursive:true,force:true});
+    }
+  }
+
   // Sitemap : ajoute les URLs /en
   try{
     const sp=path.join(SITE,'sitemap.xml');
