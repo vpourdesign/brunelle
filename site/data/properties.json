@@ -466,6 +466,515 @@
     "slug": "10963785-901-rue-arbour-sainte-therese"
   },
   {
+    "mls": "16809762",
+    "price": 675000,
+    "typeCode": "",
+    "typeLabel": "Plex",
+    "street": "215Z215AZ Rue Bruchési",
+    "city": "Blainville",
+    "postalCode": "J7B1E1",
+    "yearBuilt": "1955",
+    "areaTerrain": "7434 PC",
+    "lat": 45.651149,
+    "lon": -73.81808163,
+    "descFr": "Un véritable petit bijou situé dans un quartier résidentiel paisible et recherché, adjacent au prestigieux secteur du Fontainebleau, à quelques pas des écoles primaire et secondaire, avec un accès rapide aux autoroutes 15 et 640. Ce charmant duplex propose un logement 4 1/2 à l'étage ainsi qu'une résidence principale offrant tout le confort d'une maison unifamiliale. Vous y découvrirez deux chambres à coucher, des espaces de vie à aire ouverte baignés de lumière naturelle, une accueillante salle familiale à l'avant ainsi qu'un magnifique solarium à l'arrière. Transmise au sein de la même famille, cette propriété a bénéficié d'un entretien soigné au fil des années. Chaleureuse et extrêmement ensoleillée, elle se distingue également par son aménagement paysager exceptionnel, offrant un environnement intime et verdoyant. Une propriété charmante où il fait bon vivre!",
+    "remFr": "Superbe duplex idéal pour les petits budgets, situé dans un quartier résidentiel paisible et très recherché. Cette propriété, extrêmement bien entretenue au fil des années, vous offre un charmant 4 ½ à l'étage ainsi qu'un spacieux 5 ½ au rez-de-chaussée agrémenté d'une verrière. Vous serez séduits par son ambiance chaleureuse, sa luminosité et son aménagement extérieur exceptionnel. Une véritable cour de rêve, intime et magnifiquement aménagée, vous permettra de profiter pleinement des belles journées estivales. Une occasion idéale pour un propriétaire occupant désirant bénéficier d'un revenu locatif occasion unique.",
+    "photos": [
+      {
+        "seq": 1,
+        "type": "FACA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A89BD1DD0644D11&t=pi&f=I"
+      },
+      {
+        "seq": 2,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A87BD1DD0644D42&t=pi&f=I"
+      },
+      {
+        "seq": 3,
+        "type": "FACA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE963BFD1DD0644D24&t=pi&f=I"
+      },
+      {
+        "seq": 4,
+        "type": "VDE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A807D1DD0644DCC&t=pi&f=I"
+      },
+      {
+        "seq": 5,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A8A5D1DD0644DEA&t=pi&f=I"
+      },
+      {
+        "seq": 6,
+        "type": "VDE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A8B6D1DD0644DAD&t=pi&f=I"
+      },
+      {
+        "seq": 7,
+        "type": "SPA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A8ABD1DD0644D0E&t=pi&f=I"
+      },
+      {
+        "seq": 8,
+        "type": "SPA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A8B1D1DD0644DB1&t=pi&f=I"
+      },
+      {
+        "seq": 9,
+        "type": "VUE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A8FED1DD0644DF0&t=pi&f=I"
+      },
+      {
+        "seq": 10,
+        "type": "SPA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A8BBD1DD0644D80&t=pi&f=I"
+      },
+      {
+        "seq": 11,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9637DD1DD0644D9F&t=pi&f=I"
+      },
+      {
+        "seq": 12,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96371D1DD0644D71&t=pi&f=I"
+      },
+      {
+        "seq": 13,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96374D1DD0644D32&t=pi&f=I"
+      },
+      {
+        "seq": 14,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9637CD1DD0644D5A&t=pi&f=I"
+      },
+      {
+        "seq": 15,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9637ED1DD0644D6B&t=pi&f=I"
+      },
+      {
+        "seq": 16,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9637BD1DD06441DD&t=pi&f=I"
+      },
+      {
+        "seq": 17,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96376D1DD064411E&t=pi&f=I"
+      },
+      {
+        "seq": 18,
+        "type": "CORRIDOR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9633AD1DD0644141&t=pi&f=I"
+      },
+      {
+        "seq": 19,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96337D1DD064412E&t=pi&f=I"
+      },
+      {
+        "seq": 20,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96335D1DD06441CB&t=pi&f=I"
+      },
+      {
+        "seq": 21,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96336D1DD06441ED&t=pi&f=I"
+      },
+      {
+        "seq": 22,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96351D1DD06441A1&t=pi&f=I"
+      },
+      {
+        "seq": 23,
+        "type": "VDE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96352D1DD064410C&t=pi&f=I"
+      },
+      {
+        "seq": 24,
+        "type": "CORRIDOR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9635CD1DD06441BA&t=pi&f=I"
+      },
+      {
+        "seq": 25,
+        "type": "VER",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96390D1DD06441F0&t=pi&f=I"
+      },
+      {
+        "seq": 26,
+        "type": "VER",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96398D1DD064418E&t=pi&f=I"
+      },
+      {
+        "seq": 27,
+        "type": "VER",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96395D1DD064419D&t=pi&f=I"
+      },
+      {
+        "seq": 28,
+        "type": "SDB",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96350D1DD064417D&t=pi&f=I"
+      },
+      {
+        "seq": 29,
+        "type": "SDB",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9635BD1DD0644134&t=pi&f=I"
+      },
+      {
+        "seq": 30,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96357D1DD064415C&t=pi&f=I"
+      },
+      {
+        "seq": 31,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96361D1DD064416B&t=pi&f=I"
+      },
+      {
+        "seq": 32,
+        "type": "CCP",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96362D1DD06444DF&t=pi&f=I"
+      },
+      {
+        "seq": 33,
+        "type": "CCP",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9636FD1DD064441A&t=pi&f=I"
+      },
+      {
+        "seq": 34,
+        "type": "LOGEMENT",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE965DBD1DD064444E&t=pi&f=I"
+      },
+      {
+        "seq": 35,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE965D8D1DD064442E&t=pi&f=I"
+      },
+      {
+        "seq": 36,
+        "type": "SAL",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE965D7D1DD06444CB&t=pi&f=I"
+      },
+      {
+        "seq": 37,
+        "type": "LOGEMENT",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE965D3D1DD06444ED&t=pi&f=I"
+      },
+      {
+        "seq": 38,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE965D5D1DD06444A4&t=pi&f=I"
+      },
+      {
+        "seq": 39,
+        "type": "CUI",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9651DD1DD0644402&t=pi&f=I"
+      },
+      {
+        "seq": 40,
+        "type": "SAM",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96511D1DD06444BE&t=pi&f=I"
+      },
+      {
+        "seq": 41,
+        "type": "LOGEMENT",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96514D1DD06444F0&t=pi&f=I"
+      },
+      {
+        "seq": 42,
+        "type": "SDB",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9651CD1DD0644480&t=pi&f=I"
+      },
+      {
+        "seq": 43,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9651ED1DD064449F&t=pi&f=I"
+      },
+      {
+        "seq": 44,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9651AD1DD0644471&t=pi&f=I"
+      },
+      {
+        "seq": 45,
+        "type": "CAC",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96510D1DD0644432&t=pi&f=I"
+      },
+      {
+        "seq": 46,
+        "type": "S-E",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9651FD1DD064445A&t=pi&f=I"
+      },
+      {
+        "seq": 47,
+        "type": "LOGEMENT",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96518D1DD064446E&t=pi&f=I"
+      },
+      {
+        "seq": 48,
+        "type": "VER",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96517D1DD06442DA&t=pi&f=I"
+      },
+      {
+        "seq": 49,
+        "type": "RAN",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96541D1DD064421D&t=pi&f=I"
+      },
+      {
+        "seq": 50,
+        "type": "RAN",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96542D1DD0644242&t=pi&f=I"
+      },
+      {
+        "seq": 51,
+        "type": "RAN",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9654CD1DD064422E&t=pi&f=I"
+      },
+      {
+        "seq": 52,
+        "type": "VDE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE9650DD1DD06442C0&t=pi&f=I"
+      },
+      {
+        "seq": 53,
+        "type": "BALCON",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE96503D1DD06442EB&t=pi&f=I"
+      },
+      {
+        "seq": 54,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A80AD1DD06442AA&t=pi&f=I"
+      },
+      {
+        "seq": 55,
+        "type": "COUR",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A8F9D1DD0644201&t=pi&f=I"
+      },
+      {
+        "seq": 56,
+        "type": "FACA",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A886D1DD06442BC&t=pi&f=I"
+      },
+      {
+        "seq": 57,
+        "type": "VUE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A896D1DD06442FA&t=pi&f=I"
+      },
+      {
+        "seq": 58,
+        "type": "ENTREE",
+        "url": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDAE7A879D1DD0644281&t=pi&f=I"
+      }
+    ],
+    "features": [
+      {
+        "code": "ALLE",
+        "value": "ASPH"
+      },
+      {
+        "code": "CHAU",
+        "value": "PELC"
+      },
+      {
+        "code": "EAU",
+        "value": "AMU"
+      },
+      {
+        "code": "ENER",
+        "value": "ELEC"
+      },
+      {
+        "code": "FOND",
+        "value": "BLBE"
+      },
+      {
+        "code": "FOPO",
+        "value": "GAZ"
+      },
+      {
+        "code": "PROX",
+        "value": "AUTO"
+      },
+      {
+        "code": "PROX",
+        "value": "GCPE"
+      },
+      {
+        "code": "PROX",
+        "value": "GOLF"
+      },
+      {
+        "code": "PROX",
+        "value": "PARC"
+      },
+      {
+        "code": "PROX",
+        "value": "PCYC"
+      },
+      {
+        "code": "PROX",
+        "value": "PRIM"
+      },
+      {
+        "code": "PROX",
+        "value": "SEC"
+      },
+      {
+        "code": "PROX",
+        "value": "SFON"
+      },
+      {
+        "code": "PROX",
+        "value": "TRSP"
+      },
+      {
+        "code": "SS",
+        "value": "6"
+      },
+      {
+        "code": "SS",
+        "value": "AMNP"
+      },
+      {
+        "code": "STAT",
+        "value": "EXT"
+      },
+      {
+        "code": "SYEG",
+        "value": "EGMU"
+      },
+      {
+        "code": "AMEN",
+        "value": "HAIE"
+      },
+      {
+        "code": "TOIT",
+        "value": "BAA"
+      },
+      {
+        "code": "TOIT",
+        "value": "MBEL"
+      },
+      {
+        "code": "ZONG",
+        "value": "RES"
+      }
+    ],
+    "rooms": [
+      {
+        "seq": 1,
+        "code": "ATE",
+        "level": "0",
+        "dim": "10.2x13 P",
+        "rev": "BETO"
+      },
+      {
+        "seq": 2,
+        "code": "CAV",
+        "level": "0",
+        "dim": "14.9x16 P",
+        "rev": "BETO"
+      },
+      {
+        "seq": 3,
+        "code": "RAN",
+        "level": "0",
+        "dim": "9.8x15 P",
+        "rev": "BETO"
+      },
+      {
+        "seq": 4,
+        "code": "RAN",
+        "level": "0",
+        "dim": "9.3x22 P",
+        "rev": "BETO"
+      },
+      {
+        "seq": 5,
+        "code": "WALK",
+        "level": "0",
+        "dim": "3.9x5 P",
+        "rev": "BETO"
+      },
+      {
+        "seq": 6,
+        "code": "CAV",
+        "level": "0",
+        "dim": "10.8x5 P",
+        "rev": "BETO"
+      },
+      {
+        "seq": 7,
+        "code": "VER",
+        "level": "RC",
+        "dim": "12.4x10.7 P",
+        "rev": "TAP"
+      },
+      {
+        "seq": 8,
+        "code": "CUI",
+        "level": "RC",
+        "dim": "11.3x15.6 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 9,
+        "code": "SFM",
+        "level": "RC",
+        "dim": "13x13.9 P",
+        "rev": "AU"
+      },
+      {
+        "seq": 10,
+        "code": "SAL",
+        "level": "RC",
+        "dim": "9.6x19.4 P",
+        "rev": "AU"
+      },
+      {
+        "seq": 11,
+        "code": "CCP",
+        "level": "RC",
+        "dim": "15x9.8 P",
+        "rev": "AU"
+      },
+      {
+        "seq": 12,
+        "code": "SDB",
+        "level": "RC",
+        "dim": "6x8.5 P",
+        "rev": "CERAM"
+      },
+      {
+        "seq": 13,
+        "code": "CAC",
+        "level": "RC",
+        "dim": "10.8x10.3 P",
+        "rev": "AU"
+      }
+    ],
+    "links": [],
+    "isCoBroker": false,
+    "primaryBrokerNo": "65704",
+    "primaryBroker": {
+      "no": "65704",
+      "firstName": "Alain",
+      "lastName": "Brunelle",
+      "fullName": "Alain Brunelle",
+      "phone": "5149724207",
+      "email": "alainbrunelle@alainbrunelle.com",
+      "website": "http://www.alainbrunelle.com",
+      "photo": "https://mediaserver.centris.ca/media.ashx?id=ADDE24EDDD14139DDD1DD8BDDE&t=c&f=I",
+      "firm": "Alain Brunelle, Courtier Immobilier Inc."
+    },
+    "slug": "16809762-215z215az-rue-bruchesi-blainville"
+  },
+  {
     "mls": "19772283",
     "price": 675000,
     "typeCode": "",

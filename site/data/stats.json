@@ -1,21 +1,21 @@
 {
-  "total": 4,
-  "avgPrice": 933475,
-  "totalValue": 3733900,
+  "total": 5,
+  "avgPrice": 881780,
+  "totalValue": 4408900,
   "byCity": {
     "Sainte-Thérèse": 3,
-    "Blainville": 1
+    "Blainville": 2
   },
   "byType": {
     "Propriété": 1,
-    "Plex": 1,
+    "Plex": 2,
     "Maison de ville": 1,
     "Maison unifamiliale": 1
   },
   "priceRanges": {
     "<300k": 0,
     "300-500k": 0,
-    "500-800k": 2,
+    "500-800k": 3,
     "800k-1.5M": 1,
     ">1.5M": 1
   }
